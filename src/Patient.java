@@ -1,6 +1,6 @@
 
 public class Patient {
-
+  
     private int id;
     private String nama;
     private String namaPoli;

@@ -8,7 +8,6 @@ import java.util.List;
 
 public class PatientDAO {
 
-    // CREATE
     public boolean addPatient(Patient patient) {
 
         String sql = "INSERT INTO patients (nama, nama_poli) VALUES (?, ?)";
@@ -43,7 +42,6 @@ public class PatientDAO {
         }
     }
 
-    // READ
     public List<Patient> getAllPatients() {
 
         List<Patient> patients = new ArrayList<>();
@@ -72,7 +70,7 @@ public class PatientDAO {
         return patients;
     }
 
-    // UPDATE
+
     public boolean updatePatient(Patient patient) {
 
         String sql = "UPDATE patients SET nama = ?, nama_poli = ? WHERE id = ?";
@@ -108,7 +106,6 @@ public class PatientDAO {
         }
     }
 
-    // DELETE
     public boolean deletePatient(int id) {
 
         String sql = "DELETE FROM patients WHERE id = ?";
